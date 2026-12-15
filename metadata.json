@@ -1,0 +1,6 @@
+{
+  "name": "Vân Da — Ví Da Thủ Công Cho Phái Nữ",
+  "description": "Cửa hàng ví da thật handmade phong cách dành cho phái nữ tích hợp giỏ hàng trực tuyến và blog chia sẻ kinh nghiệm bảo quản sản phẩm da.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
